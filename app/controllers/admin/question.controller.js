@@ -199,7 +199,6 @@ exports.searchQuestions = async (req, res) => {
         data: [],
       });
     }
-
     const escapedText = searchText.replace(
       /[.*+?^${}()|[\]\\]/g,
       "\\$&"
